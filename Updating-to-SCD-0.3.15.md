@@ -43,7 +43,7 @@ def test_ensure_clean_workspace(scd_api, scd_session):
     elif scd_api == scd.API_0_3_15:
         # Do new thing
     else:
-        raise ValueError('Unsupported SCD API version: {}'.format(scd_api)
+        raise ValueError('Unsupported SCD API version: {}'.format(scd_api))
 ```
 
 If the test is now completely different in 0.3.15 but still fits within the sequence it is a part of, a new test can be introduced.  E.g.:
